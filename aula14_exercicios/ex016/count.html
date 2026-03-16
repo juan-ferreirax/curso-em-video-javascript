@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador</title>
+    <link rel="stylesheet" href="count-style.css">
+</head>
+<body>
+    <header>
+        <h1>Let's Count</h1>
+    </header>
+    <section>
+        <div>
+            <p>Início:
+                <input type="number" name="numstart" id="start">
+            </p>
+            <p>Fim:
+                <input type="number" name="numend" id="end">
+            </p>
+            <p>Passo:
+                <input type="number" name="numpass" id="pass">
+            </p>
+            <input type="button" value="contar" id="count" onclick="contar()">
+        </div>
+        <div id="res">
+            Resultado:
+        </div>
+    </section>
+    <footer>
+        <p>&copy; Juan Pablo</p>
+    </footer>
+    <script src="count-script.js"></script>
+</body>
+</html>
