@@ -2,6 +2,8 @@
 
 Exercícios resolvidos e anotações do curso de JavaScript do Curso em Vídeo, com foco em fundamentos da linguagem, DOM, eventos, condições, laços, arrays, funções e objetos. O material está organizado por aulas para facilitar o estudo progressivo e a revisão dos conteúdos.
 
+- Os exemplos que utilizam estilização podem ser acessados diretamente através do índice disponível em: https://juan-ferreirax.github.io/curso-em-video-javascript/
+
 ## 📂 Estrutura do Repositório
 
 A organização dos exercícios foi feita por aula, seguindo a evolução do curso:
